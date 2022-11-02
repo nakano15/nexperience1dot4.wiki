@@ -1,0 +1,2 @@
+To add to this mod, you can make use of hooks, or use Mod.Calls on the mod.
+For some mod calls, will be necessary to add a reference to the mod on your mod source, and also your editor you use to make your mod.
