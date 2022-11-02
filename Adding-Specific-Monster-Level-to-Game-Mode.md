@@ -3,7 +3,7 @@ You will need to provide the id of the game mode you want to add the level info 
 You can find NExperience game mode ids on constants at the top of the main script.
 https://github.com/nakano15/nexperience1dot4/blob/main/nexperience1dot4.cs
 
-The arguments are as follow:
+The arguments are as follow:<br>
 `"AddMonsterLevel", string GameModeID, int or int[] MobID, int Level, bool CountsTowardCap = true, Func<bool> Requirement = null`<br>
 The first argument is the command id. Necessary for the mod to know what you want to do.<br>
 The second argument is the id of the game mode. It is necessary to provide it, so the mod knows where to add the monster info to.<br>
