@@ -13,6 +13,6 @@ The byte values are as follow:
 
 Let's say that I have "NExperience" as the object reference of N Experience mod.
 To add a custom damage class I made as Summon damage, I would need to write this:
-NExperience.Call("AddDamageClass", MyCustomDamageClass, 3);
+`NExperience.Call("AddDamageClass", MyCustomDamageClass, 3);`
 
 If everything goes well, it will return a boolean with the value 'true'.
